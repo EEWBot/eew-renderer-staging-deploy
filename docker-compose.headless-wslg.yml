@@ -1,6 +1,6 @@
 services:
   eewrendererstg:
-    image: ghcr.io/eewbot/eew-renderer:dev@sha256:e26cacae7569865772344c586625de6dddc92ecda87d3a5642c9a47d8f24aa68
+    image: ghcr.io/eewbot/eew-renderer:dev@sha256:ce087bede72fd97f394a8ea550484243ddda6bbb767483ea916333a8da2a8ac3
     hostname: eewrenderer
     container_name: eewrendererstg${VARIANT:-}__eewrendererstg
     restart: unless-stopped
